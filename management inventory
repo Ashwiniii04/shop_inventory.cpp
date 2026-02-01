@@ -1,0 +1,20 @@
+# Shop Inventory Management (C++)
+
+A simple C++ program demonstrating basic object-oriented programming,
+arrays, and condition checking.
+
+## Features
+- Add items with code and quantity
+- Update item quantity
+- Display low-stock items based on a threshold
+
+## Concepts Used
+- Classes and objects
+- Arrays
+- Loops and conditionals
+- Input / Output
+
+## How to Run
+Compile using:
+g++ shop.cpp -o shop
+./shop
